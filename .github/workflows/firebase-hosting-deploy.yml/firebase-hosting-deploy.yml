@@ -28,3 +28,5 @@ jobs:
           firebaseServiceAccount: '${{ steps.gac.outputs.json }}'
           projectId: realtor-go-firebase
           channelId: live
+
+# Deploys the static site (index.html + firebase.json); no build step
